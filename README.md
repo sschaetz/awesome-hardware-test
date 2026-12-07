@@ -59,6 +59,7 @@ A curated list of awesome hardware test projects
 ### Test Suites for specific Hardware
 - [HTX](https://github.com/open-power/HTX) - A suite of test tools for hardware validation of OpenPOWER system
 - [hwtests](https://github.com/dolphin-emu/hwtests) - A test suite for GameCube/Wii hardware
+- [guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) - Zero-dependency Python CLI for offline pre-deployment configuration diagnostics, DDS/network preflight checklists, and Sim2Real policy-bundle validation targeting Unitree legged robots
 
 ### Videos, Presentations, Blogs, Articles
 - [danafosmer.com](https://www.danafosmer.com/) - blog by a test engineer working in the medical device industry
