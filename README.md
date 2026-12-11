@@ -67,3 +67,4 @@ A curated list of awesome hardware test projects
 - [Embedded platform testing with Bazel Remote Execution (video)](https://www.youtube.com/watch?v=31NbVHEdUWE) - An explanation of how to use Bazel Remote Execution for building and testin software for embedded platforms
 - [Testing Hardware Using Rust Firmware and Rust Based CLI (2021)](https://www.jaredwolff.com/testing-hardware-using-rust/) - discusses testing hardware using Rust with a focus on building a CLI
 - [RIM's LEGO Machines Test Blackberry](https://www.sentex.ca/~mwandel/legos/legos.html) - a showcase of how Matthias Wandel used Lego to test RIM's Blackberry
+- [PCB thermal reliability: D-coupons and interconnect stress testing](https://tovior.com/resources/ipc-6012-d-coupon-ist-thermal-reliability-high-speed-pcb/) - Compares thermal stress and microsection evidence with resistance monitoring during thermal cycling.
