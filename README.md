@@ -59,6 +59,7 @@ A curated list of awesome hardware test projects
 ### Test Suites for specific Hardware
 - [HTX](https://github.com/open-power/HTX) - A suite of test tools for hardware validation of OpenPOWER system
 - [hwtests](https://github.com/dolphin-emu/hwtests) - A test suite for GameCube/Wii hardware
+- [Silicon-Verdict](https://github.com/nazeeh111/Silicon-Verdict) - Open arithmetic/DSP pre-silicon test-chip benchmark and iCEBreaker/IHP evaluation suite separating model, simulation, board, and silicon evidence.
 
 ### Videos, Presentations, Blogs, Articles
 - [danafosmer.com](https://www.danafosmer.com/) - blog by a test engineer working in the medical device industry
