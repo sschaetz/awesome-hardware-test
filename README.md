@@ -59,6 +59,7 @@ A curated list of awesome hardware test projects
 ### Test Suites for specific Hardware
 - [HTX](https://github.com/open-power/HTX) - A suite of test tools for hardware validation of OpenPOWER system
 - [hwtests](https://github.com/dolphin-emu/hwtests) - A test suite for GameCube/Wii hardware
+- [TestSlate](https://testslate.org) - Free browser-based diagnostics for display, speakers, microphone and keyboard (dead pixels, refresh rate, backlight bleeding). Runs locally, no install or login.
 
 ### Videos, Presentations, Blogs, Articles
 - [danafosmer.com](https://www.danafosmer.com/) - blog by a test engineer working in the medical device industry
