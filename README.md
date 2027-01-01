@@ -55,6 +55,7 @@ A curated list of awesome hardware test projects
 ### Hardware Mocking
 - [pyvisa-sim](https://github.com/pyvisa/pyvisa-sim) - A PyVISA backend that simulates a large part of the "Virtual Instrument Software Architecture"
 - [umockdev](https://github.com/martinpitt/umockdev) - mocks Linux devices for creating integration tests for hardware related libraries and programs
+- [BotsTest AI Lab](https://ai.botstest.com/) - Browser-based URDF/MJCF/SDF/USDA/GLB 3D robot inspector and multi-engine closed-loop control simulator (PID, LQR, MPC, ADRC, Impedance) supporting 74 official robot models
 
 ### Test Suites for specific Hardware
 - [HTX](https://github.com/open-power/HTX) - A suite of test tools for hardware validation of OpenPOWER system
